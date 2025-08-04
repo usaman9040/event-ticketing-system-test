@@ -1,5 +1,3 @@
-# Event Ticketing System
-
 A comprehensive event ticketing platform consisting of a Laravel backend API and Flutter mobile application, featuring secure authentication, multi-type ticket support, and robust purchase management.
 
 ## 📋 Table of Contents
@@ -634,6 +632,24 @@ flutter test test/widget_test/
    - Database sharding for high-volume events
 
 ---
+## Media
+
+<img width="320" alt="1" src="https://github.com/user-attachments/assets/e38843a6-5bff-4ac1-9635-db692a14bb79" />
+<img width="320" alt="2" src="https://github.com/user-attachments/assets/8121fc34-e924-4c48-a845-0913d5f97ee9" />
+<img width="320" alt="3" src="https://github.com/user-attachments/assets/62c82559-8455-499e-a542-37a8ba891d6a" />
+<img width="320" alt="4" src="https://github.com/user-attachments/assets/29937086-b77b-42b5-9c5a-6888a8b1970d" />
+<img width="320" alt="5" src="https://github.com/user-attachments/assets/03962a62-2079-4d93-b7d2-0751e09c8f70" />
+<img width="320" alt="6" src="https://github.com/user-attachments/assets/40ff7034-8fc6-4ac2-90c2-f52b6f7fbf30" />
+<img width="320" alt="7" src="https://github.com/user-attachments/assets/9b616755-c03b-4e82-9c97-e6fbd3c7a1b2" />
+<img width="320" alt="8" src="https://github.com/user-attachments/assets/a65f3446-c380-425d-be6a-c2947b993366" />
+<img width="320" alt="9" src="https://github.com/user-attachments/assets/cf42b65d-cc17-421a-84fc-ef34059804ee" />
+<img width="320" alt="10" src="https://github.com/user-attachments/assets/69ce7710-be1a-4c2e-a38a-4d736676b865" />
+<img width="320" alt="11" src="https://github.com/user-attachments/assets/c5d253a4-46bf-4189-939a-a2dfbbd2f739" />
+<img width="320" alt="12" src="https://github.com/user-attachments/assets/33c56884-8a86-4108-81f5-a6f37d4c45c6" />
+
+
+
+
 
 **Assessment Note**: This comprehensive event ticketing system demonstrates full-stack development expertise, combining Laravel's robust backend capabilities with Flutter's cross-platform mobile development. The architecture emphasizes security, scalability, and maintainability while providing an excellent user experience across platforms.
 
